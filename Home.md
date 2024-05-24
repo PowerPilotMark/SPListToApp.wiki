@@ -11,6 +11,8 @@ When the user does any of the following, your Power App will automatically open:
 
 ## Creating a Power App that can utilize Deep Linking via the Param function
 
+For more on Deep Linking, refer to https://www.youtube.com/watch?v=Hrc51S2NgBo
+
 ## Creating a Redirect Page in Site Assets
 
 ## Changing the NewFormUrl, EditFormUrl, and DisplayFormUrl to the Redirect Page using PnP PowerShell
