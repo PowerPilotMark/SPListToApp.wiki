@@ -1,1 +1,0 @@
-Changing the NewFormUrl, EditFormUrl, and DisplayFormUrl to the Redirect Page using PnP PowerShell
