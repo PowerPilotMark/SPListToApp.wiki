@@ -1,3 +1,5 @@
+**Integrating Power Apps Canvas Apps with SharePoint**
+
 With this project, you will be able to integrate SharePoint with your Power App.
 
 When the user does any of the following, your Power App will automatically open:
