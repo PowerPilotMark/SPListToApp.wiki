@@ -9,11 +9,11 @@ When the user does any of the following, your Power App will automatically open:
 4. The user clicks on the "Link To Item" link you included in an email from Power Automate.
 5. Anywhere within SharePoint where SharePoint would normally open a form, your Power App will open instead.
 
-# Creating a Power App that can utilize Deep Linking via the Param function
+## Creating a Power App that can utilize Deep Linking via the Param function
 
-# Creating a Redirect Page in Site Assets
+## Creating a Redirect Page in Site Assets
 
-# Changing the NewFormUrl, EditFormUrl, and DisplayFormUrl to the Redirect Page using PnP PowerShell
+## Changing the NewFormUrl, EditFormUrl, and DisplayFormUrl to the Redirect Page using PnP PowerShell
 
 
 
